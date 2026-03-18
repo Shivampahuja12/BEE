@@ -1,5 +1,30 @@
 {
   "dependencies": {
-    "express": "^5.2.1"
-  }
+    "accessibility": "^6.1.0",
+    "cookie-parser": "^1.4.7",
+    "express": "^5.2.1",
+    "one-liner-joke": "^1.2.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  },
+  "name": "bee",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Shivampahuja12/BEE.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Shivampahuja12/BEE/issues"
+  },
+  "homepage": "https://github.com/Shivampahuja12/BEE#readme"
 }
